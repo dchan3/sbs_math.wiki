@@ -17,6 +17,7 @@ _I don't want to sound picky but these are just some things I noticed that would
 _Some ideas:_
 _- Thicker vertical lines on the number line, about the same thickness as the horizontal line._
 _- Font isn't showing up for me...any idea on how I can fix that or if that is something to fix within the app?_
+_(font works for me on mac with iphone sim, but not on pc with android sim. So it's really inconsistent.)_
 _- Not sure if this is just because the font isn't showing up on my laptop but when the dogs come back up to the number line, it seems odd to have the numbers that were already on the line half behind the dogs. Can you line up the balls with the numbers and the dogs with the numbers with the numbers on the line so it covers them up on the same spots? Sorry does that make sense? If the balls/dogs cover up the number line numbers the dogs will land on top of the line not on it. But is that okay since even though it's on top of the horizontal line, it's still on top of the vertical line?_
 
 Programming
