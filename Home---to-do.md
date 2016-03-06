@@ -32,6 +32,10 @@ kCount_03
 
 5. Issue with put.operator check, if any operator hits another and is below and to the left of put.x,put.y then it goes ahead to check. 
 
+kCount_02_02: 
+
+1. Ensure that the new number counter works.
+
 ***
 
 
