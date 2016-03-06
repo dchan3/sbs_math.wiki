@@ -11,17 +11,25 @@ Individual Level to Do's
 kCount_01:
 
 1. Implement new graph to expand where we can place the dogs.
+
 2. Clear up memory leak, appears tied to how we create dogs.
 
 kCount_02: 
+
 1. Clean up and add backgrounds like kCount_01
+
 2. Polish the way the dogs line up so that they all line up in the line. (Not sure we have enough room)
 
 kCount_03
+
 1. Clear up memory leak
+
 2. On check, add number counters to dogs during check, 
+
 3. Shonelle: Check out look and see what you'd like to change
+
 4. Make it clearer if their answer is right
+
 5. Issue with put.operator check, if any operator hits another and is below and to the left of put.x,put.y then it goes ahead to check. 
 
 ***
