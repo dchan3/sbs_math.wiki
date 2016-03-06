@@ -1,9 +1,33 @@
-Welcome to the sbs_math wiki!
-So I'd just like to let everyone know if you didn't see the email we are IRB approved and fully ready to go.
+sbs_math to do list:
 
-Look
+1. Memory Leak: When I added the go back to menu button, it seems to have shown we have a memory leak, as we move between scenes it appears the amount of memory we are using goes up. Check out the performance numbers at the center top of the app. It has the fps, then memory.
+
+2. Random shutdown? Does anyone else expereince this but every once in a while the app just resets on me.
+
+3. Still haven't figured out the font issue, I'd ignore it for now because we are able to get the font working on iPad/iPhone so that's really most important.
+
+Individual Level to Do's
+
+kCount_01:
+
+1. Implement new graph to expand where we can place the dogs.
+2. Clear up memory leak, appears tied to how we create dogs.
+
+kCount_02: 
+1. Clean up and add backgrounds like kCount_01
+2. Polish the way the dogs line up so that they all line up in the line. (Not sure we have enough room)
+
+kCount_03
+1. Clear up memory leak
+2. On check, add number counters to dogs during check, 
+3. Shonelle: Check out look and see what you'd like to change
+4. Make it clearer if their answer is right
+5. Issue with put.operator check, if any operator hits another and is below and to the left of put.x,put.y then it goes ahead to check. 
+
+***
 
 
+Resolved to do's
 1. The backgrounds look cool! I tried out mixing different colors and backgrounds. What color did you have in mind us using for the text, highlight, balls etc.
 
 The backgrounds are pink, green, and blue so the text would be best as black/yellow with highlights of yellow.
