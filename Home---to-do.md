@@ -1,10 +1,9 @@
 sbs_math to do list:
 
-1. Memory Leak: When I added the go back to menu button, it seems to have shown we have a memory leak, as we move between scenes it appears the amount of memory we are using goes up. Check out the performance numbers at the center top of the app. It has the fps, then memory.
 
-2. Random shutdown? Does anyone else expereince this but every once in a while the app just resets on me.
+1. Random shutdown? Does anyone else expereince this but every once in a while the app just resets on me.
 
-3. Still haven't figured out the font issue, I'd ignore it for now because we are able to get the font working on iPad/iPhone so that's really most important.
+2. Still haven't figured out the font issue, I'd ignore it for now because we are able to get the font working on iPad/iPhone so that's really most important.
 
 Individual Level to Do's
 
@@ -40,6 +39,10 @@ kCount_02_02:
 
 
 Resolved to do's
+
+1. Memory Leak: When I added the go back to menu button, it seems to have shown we have a memory leak, as we move between scenes it appears the amount of memory we are using goes up. Check out the performance numbers at the center top of the app. It has the fps, then memory.
+***
+
 1. The backgrounds look cool! I tried out mixing different colors and backgrounds. What color did you have in mind us using for the text, highlight, balls etc.
 
 The backgrounds are pink, green, and blue so the text would be best as black/yellow with highlights of yellow.
